@@ -1,0 +1,110 @@
+[
+  {
+    "id": "in-01",
+    "title": "Data Analyst Intern",
+    "company": "NileTech Analytics",
+    "description": "Paid internship with a monthly stipend. Work with SQL, Excel and Python dashboards on real sales data. Hybrid schedule, 3 days at our Cairo office.",
+    "url": "https://example.com/apply/in-01",
+    "location_text": "Cairo, Egypt",
+    "source": "seed"
+  },
+  {
+    "id": "in-02",
+    "title": "Junior Web Developer Intern",
+    "company": "OpenCode Collective",
+    "description": "Unpaid internship, free of charge, with a certificate. Fully remote. Build features with HTML, JavaScript and FastAPI under a mentor.",
+    "url": "https://example.com/apply/in-02",
+    "location_text": "Remote",
+    "source": "seed"
+  },
+  {
+    "id": "in-03",
+    "title": "Full-Stack Bootcamp Internship",
+    "company": "Delta Academy",
+    "description": "On-site training program in Alexandria. Participants pay a program fee of 4,000 EGP. Covers React, Python and a final project.",
+    "url": "https://example.com/apply/in-03",
+    "location_text": "Alexandria, Egypt",
+    "source": "seed"
+  },
+  {
+    "id": "in-04",
+    "title": "Social Media Marketing Intern",
+    "company": "BrightWave Agency",
+    "description": "Support campaigns, content calendars and SEO reports. Online role, flexible hours. Compensation details shared at interview.",
+    "url": "https://example.com/apply/in-04",
+    "location_text": "Remote",
+    "source": "seed"
+  },
+  {
+    "id": "in-05",
+    "title": "Industrial Engineering Intern",
+    "company": "Pyramid Manufacturing",
+    "description": "Paid on-site internship with a monthly allowance. Help with AutoCAD drawings and production line analysis at our 10th of Ramadan plant.",
+    "url": "https://example.com/apply/in-05",
+    "location_text": "10th of Ramadan, Egypt",
+    "source": "seed"
+  },
+  {
+    "id": "in-06",
+    "title": "UI/UX Design Intern",
+    "company": "Pixel Souk",
+    "description": "Free volunteer program, hybrid in Giza. Learn Figma, user research and branding while joining a real product team.",
+    "url": "https://example.com/apply/in-06",
+    "location_text": "Giza, Egypt",
+    "source": "seed"
+  },
+  {
+    "id": "in-07",
+    "title": "Cyber Security Trainee",
+    "company": "SafeNet Institute",
+    "description": "Online virtual training on networking, Linux and cyber security basics. Registration fee applies, discounts for students.",
+    "url": "https://example.com/apply/in-07",
+    "location_text": "Remote",
+    "source": "seed"
+  },
+  {
+    "id": "in-08",
+    "title": "Arabic Content Writer Intern",
+    "company": "Kalima Media",
+    "description": "Remote paid internship (stipend per article). Write Arabic blog posts and social copy, with editing feedback.",
+    "url": "https://example.com/apply/in-08",
+    "location_text": "Remote",
+    "source": "seed"
+  },
+  {
+    "id": "in-09",
+    "title": "Accounting Assistant Intern",
+    "company": "Delta Audit Group",
+    "description": "Unpaid in-person internship, no fee. Learn bookkeeping, Excel and audit basics at our Mansoura office.",
+    "url": "https://example.com/apply/in-09",
+    "location_text": "Mansoura, Egypt",
+    "source": "seed"
+  },
+  {
+    "id": "in-10",
+    "title": "AI / Machine Learning Intern",
+    "company": "Horizon AI Labs",
+    "description": "Paid stipend, hybrid in Dubai. Work on machine learning models in Python, data cleaning and evaluation with senior engineers.",
+    "url": "https://example.com/apply/in-10",
+    "location_text": "Dubai, UAE",
+    "source": "seed"
+  },
+  {
+    "id": "in-11",
+    "title": "HR Operations Intern",
+    "company": "Najd Talent",
+    "description": "On-site role at our Riyadh office supporting recruiting, onboarding and employee records.",
+    "url": "https://example.com/apply/in-11",
+    "location_text": "Riyadh, Saudi Arabia",
+    "source": "seed"
+  },
+  {
+    "id": "in-12",
+    "title": "Python Automation Intern",
+    "company": "ScriptLab",
+    "description": "Free online internship. Automate reports and testing with Python, requests and Git. Certificate on completion.",
+    "url": "https://example.com/apply/in-12",
+    "location_text": "Remote",
+    "source": "seed"
+  }
+]
