@@ -1,0 +1,23 @@
+[
+  {
+    "name": "remotive",
+    "type": "json",
+    "enabled": true,
+    "url": "https://remotive.com/api/remote-jobs",
+    "params": {"search": "intern", "limit": 50},
+    "items_path": "jobs",
+    "fields": {"title": "title", "company": "company_name", "url": "url", "location": "candidate_required_location", "description": "description"},
+    "extra": {"Salary": "salary", "Type": "job_type"},
+    "remote": true,
+    "note": "Remotive public API. Credit Remotive as the source and keep requests to a few per day."
+  },
+  {
+    "name": "example_rss",
+    "type": "rss",
+    "enabled": false,
+    "url": "https://example.com/internships.xml",
+    "company": "Example Organization",
+    "location": "Cairo, Egypt",
+    "note": "Template for any RSS/Atom feed. Set enabled to true and replace the URL."
+  }
+]
