@@ -35,4 +35,7 @@ jobs:
           SCOUT_INTERVAL_SECONDS: '86400'
           SCOUT_MERGE_SOURCES: '0'
         run: |
+              mkdir -p data
               python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
+              mkdir -p data
+              python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"s s; res = s.run_sync(); print('SYNC_RESULT:', res)"
