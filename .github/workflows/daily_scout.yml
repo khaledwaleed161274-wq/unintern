@@ -1,0 +1,37 @@
+name: Daily Internship Scout
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily scout
+        env:
+          LLM_PROVIDER: openai_compatible
+          CLOUD_BASE_URL: https://api.groq.com/openai/v1
+          CLOUD_MODEL: openai/gpt-oss-120b
+          CLOUD_API_KEY: ${{ secrets.CLOUD_API_KEY }}
+          SEARCH_PROVIDER: serper
+          SEARCH_API_URL: https://google.serper.dev/search
+          SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
+          SEARCH_RESULTS_PER_QUERY: '10'
+          SCOUT_QUERIES: 'computer science internship|software engineer intern|data science internship|machine learning internship|cybersecurity internship|web developer internship|backend frontend intern|mobile app developer intern|devops internship|internship for computer science students'
+          SCOUT_ENABLED: '1'
+          SCOUT_INTERVAL_SECONDS: '86400'
+          SCOUT_MERGE_SOURCES: '0'
+        run: python -c "import daily_scout_agent as s; print(dir(s))"
