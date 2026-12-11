@@ -42,8 +42,10 @@ jobs:
           SCOUT_ENABLED: '1'
           SCOUT_INTERVAL_SECONDS: '86400'
           SCOUT_MERGE_SOURCES: '0'
+          PYTHONPATH: .
         run: |
           mkdir -p data
-          cp -f internships.json data/internships.json
+          if [ ! -f data/internships.json ]; then
+            echo "[]" > data/internships.json
+          fi
           python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
-              python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
