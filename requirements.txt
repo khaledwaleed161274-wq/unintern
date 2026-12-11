@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+requests>=2.31
+fpdf2>=2.7.9
+pypdf>=4.0
+python-multipart>=0.0.9
+# اختياري: لفتح نموذج التقديم في متصفح للمراجعة البشرية
+# playwright>=1.44
