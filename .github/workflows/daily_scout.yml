@@ -48,4 +48,4 @@ jobs:
           if [ ! -f data/internships.json ]; then
             echo "[]" > data/internships.json
           fi
-          python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
+          python -c "from agents import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
