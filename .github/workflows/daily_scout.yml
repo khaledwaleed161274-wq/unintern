@@ -36,6 +36,5 @@ jobs:
           SCOUT_MERGE_SOURCES: '0'
         run: |
               mkdir -p data
+              cp -f internships.json data/internships.json
               python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"
-              mkdir -p data
-              python -c "import daily_scout_agent as s; res = s.run_sync(); print('SYNC_RESULT:', res)"s s; res = s.run_sync(); print('SYNC_RESULT:', res)"
