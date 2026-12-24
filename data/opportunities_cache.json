@@ -1,6 +1,36 @@
 {
- "last_sync": "2026-12-23T12:57:00.853179+00:00",
+ "last_sync": "2026-12-24T13:01:12.555730+00:00",
  "items": [
+  {
+   "id": "web-db5bac1998eb",
+   "title": "Now Hiring: 500 Computer Science Intern Jobs in Florida",
+   "company": "Indeed",
+   "description": "Browse 571 Computer Science Intern jobs in Florida. New jobs posted today. Up to $23 an hour Full-time 40 hours per week. Minimum of 30 hours per week",
+   "url": "https://www.indeed.com/q-computer-science-intern-l-florida-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-0e8ba722b4d3",
+   "title": "Computer Science Intern Jobs in Florida (426 Open Roles)",
+   "company": "Linkedin",
+   "description": "426 Computer Science Intern jobs in Florida. New Computer Science Intern jobs added daily. Boca Raton, Jupiter, Miami, or Sunrise, FL. Hiring 1 week ago",
+   "url": "https://www.linkedin.com/jobs/computer-science-intern-jobs-florida",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-b32bfe7f6c23",
+   "title": "Computer Science Internship Jobs in Gainesville, FL",
+   "company": "Ziprecruiter",
+   "description": "Browse 135 GAINESVILLE, FL COMPUTER SCIENCE INTERNSHIP jobs ($15-$43/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Computer-Science-Internship/-in-Gainesville,FL",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
   {
    "id": "web-7f00f486f7fe",
    "title": "Computer Science Internships",
@@ -9,17 +39,777 @@
    "url": "https://joinhandshake.com/internships/role/computer-science/",
    "location_text": "",
    "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
   },
   {
-   "id": "web-0058fe0847ff",
-   "title": "Computer science internship jobs",
-   "company": "Indeed",
-   "description": "Browse 4710 Computer Science Internship jobs. Up to $1,000 a month Internship 15 to 25 hours per week ・ $25.50 - $45.00 an hour ・ $20 - $25 an hour Internship",
-   "url": "https://www.indeed.com/q-computer-science-internship-jobs.html",
+   "id": "web-f4ddcb024c10",
+   "title": "Computer Science internships in Florida (19 open)",
+   "company": "Interninsider",
+   "description": "19 open Computer Science internships in Florida from 14 companies, updated continuously. Read the full posting free, then apply on Intern Insider.",
+   "url": "https://interninsider.me/internships/fields/computer-science/florida",
    "location_text": "",
    "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-ac36af3d8dd5",
+   "title": "Computer Science Intern jobs in Jacksonville, FL",
+   "company": "Indeed",
+   "description": "Browse 84 Computer Science Intern jobs in Jacksonville, FL. This is a 12-week, full-time experience- $17 an hour Full-time +1 40 hours per week Monday ・ $74, ...",
+   "url": "https://www.indeed.com/q-computer-science-intern-l-jacksonville,-fl-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-33b13cca1d15",
+   "title": "108 computer science intern Jobs in Florida, November 2026",
+   "company": "Glassdoor",
+   "description": "Search Computer science intern jobs in Florida with company ratings & salaries. 108 open jobs for Computer science intern in Florida.",
+   "url": "https://www.glassdoor.com/Job/florida-computer-science-intern-jobs-SRCH_IL.0,7_IS3318_KO8,31.htm",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-6323d256a61f",
+   "title": "Computer Science Internships Austin (127 open now!) - Prosple",
+   "company": "Prosple",
+   "description": "Computer Science Internships Austin (127 open now!) · A. Allen Control Systems. Computer Vision/Machine Learning Intern, 2027 · Dell. Dell. Data Science ...",
+   "url": "https://prosple.com/search-jobs/computer-science-internships-austin-398665",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-b77fd7e30694",
+   "title": "$15-$26/hr Computer Science Intern Jobs in Jacksonville, FL",
+   "company": "Ziprecruiter",
+   "description": "Browse 135 JACKSONVILLE, FL COMPUTER SCIENCE INTERN jobs ($15-$26/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Computer-Science-Intern/-in-Jacksonville,FL",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-d763d63b5359",
+   "title": "220 Software Engineering Intern Jobs in Los Angeles",
+   "company": "Linkedin",
+   "description": "220 Software Engineering Intern jobs in Los Angeles. Leverage your professional network, and get hired. Actively Hiring 1 week ago",
+   "url": "https://www.linkedin.com/jobs/software-engineering-intern-jobs-los-angeles-ca",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-76f0628e4b33",
+   "title": "Software Engineer Intern jobs in Los Angeles, CA",
+   "company": "Indeed",
+   "description": "Software Engineering Intern (Summer 2027). Freeform. Los Angeles, CA. $34 - $38 an hour. Experience developing embedded or real-time software systems.",
+   "url": "https://www.indeed.com/q-software-engineer-intern-l-los-angeles,-ca-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-d17eb000b52b",
+   "title": "2027 SWE internship & new graduate job list ...",
+   "company": "Github",
+   "description": "Software Engineering Intern - PhD San Francisco, CA +2 $67/hr Apply. Snap Software Engineer Intern - Summer",
+   "url": "https://github.com/speedyapply/2027-SWE-College-Jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-fe3d3bb28318",
+   "title": "Software Engineer - Intern (US)",
+   "company": "Citadelsecurities",
+   "description": "As an intern, you'll get to challenge the impossible in technology through an 11-week program … base salary range for this role is $4,500 to $5,800 per week.",
+   "url": "https://www.citadelsecurities.com/careers/details/software-engineer-intern-us/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c438c669dbcf",
+   "title": "Software Engineer Program Internship",
+   "company": "Jpmorganchase",
+   "description": "Our summer internship is designed to help you grow as both a technologist and a professional while gaining a realistic view of what it's like to build ...",
+   "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/software-engineer-summer",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-6d2c0f9f6e2c",
+   "title": "Software Engineer Intern Jobs in Los Angeles, CA",
+   "company": "Ziprecruiter",
+   "description": "A Software Engineer Intern assists in designing, developing, and testing software applications under the guidance of experienced engineers.",
+   "url": "https://www.ziprecruiter.com/Jobs/Software-Engineer-Intern/-in-Los-Angeles,CA",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c11da511c4ad",
+   "title": "Software Engineer Internship, New York",
+   "company": "Janestreet",
+   "description": "During the internship, you'll be closely mentored by full-time software engineers. Mentors design intern projects based on their team's current needs and are ...",
+   "url": "https://www.janestreet.com/join-jane-street/position/8599644002/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-85fd31ad7c82",
+   "title": "Software Engineering Intern, Glendale, CA, Summer 2027",
+   "company": "Disneycareers",
+   "description": "We are seeking rising juniors and seniors for our paid, 12-week Software Engineering Internship Program based in Glendale, CA. As a Disney Tech ...",
+   "url": "https://www.disneycareers.com/en/job/glendale/software-engineering-intern-glendale-ca-summer-2027/391/104937377424",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-1070613a3943",
+   "title": "Software Engineer, Intern (Summer)",
+   "company": "Stripe",
+   "description": "As an intern at Stripe you'll work on projects across our stack that directly impact the way millions of businesses operate. You'll own problems end to end with ...",
+   "url": "https://stripe.com/careers/listing/software-engineer-intern-summer/8128745",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-073d9bebe796",
+   "title": "Data Science Internships",
+   "company": "Joinhandshake",
+   "description": "Browse 345+ Data Science Internships. Connect with top employers hiring students and recent grads on Handshake. Apply today! Data Engineer Intern $20+/hr",
+   "url": "https://joinhandshake.com/internships/role/data-science/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-fe43dfcdf3ed",
+   "title": "Data Science Intern jobs",
+   "company": "Indeed",
+   "description": "Browse 3832 Data Science Intern jobs. New jobs posted today. $34.50 an hour Internship ・ $26 - $33 an hour Full-time +2 ・ $8,000 - $10,000 a month ...",
+   "url": "https://www.indeed.com/q-data-science-intern-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-0dea83c4cbc3",
+   "title": "$15-$20/hr Internship Data Science Intern Jobs St Louis, MO",
+   "company": "Ziprecruiter",
+   "description": "Interns are paid $15 per hour worked. Interns gain hands-on experience with tools like Python, R, SQL, and machine learning libraries,",
+   "url": "https://www.ziprecruiter.com/Jobs/Internship-Data-Science-Intern/-in-St-Louis,MO",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c16210326552",
+   "title": "Data Science Internship Program",
+   "company": "Masslifesciences",
+   "description": "The Data Science Internship program focuses on increasing the availability of data science talent in the life sciences.",
+   "url": "https://www.masslifesciences.com/programs/datascienceinternshipchallenge/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-6e3d0b18bf64",
+   "title": "Data Science Internships in USA (4,717 open now!) - Prosple",
+   "company": "Prosple",
+   "description": "Data Science Internships in USA (4,717 open now!) Data Science $19-32 N. Data Science Intern $100-110k … it will be about Systems Design and Decision ...",
+   "url": "https://prosple.com/search-jobs/data-science-internships-usa-311311",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-03e4be67ab4d",
+   "title": "5000+ Data Science Intern Jobs in United States",
+   "company": "Linkedin",
+   "description": "Today's top 5000+ Data Science Intern jobs in United States. Leverage your professional network, and get hired. New Data Science Intern jobs added daily.",
+   "url": "https://www.linkedin.com/jobs/data-science-intern-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-1533624e27b2",
+   "title": "Now Hiring: 100 Data Science Intern Jobs in Missouri",
+   "company": "Indeed",
+   "description": "Browse 173 Data Science Intern jobs in Missouri. $15 an hour Full-time +2 40 hours per week. Test your work and check results against source data.",
+   "url": "https://www.indeed.com/q-data-science-intern-l-missouri-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-761772dabefb",
+   "title": "Remote Data Science Internships | RemoteRocketship.com",
+   "company": "Remoterocketship",
+   "description": "Search 24 data science remote jobs. 1 added this week. Apply to flexible positions like head of data, data science lead, growth data scientist.",
+   "url": "https://www.remoterocketship.com/jobs/data-scientist/internships/",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c81edaba6231",
+   "title": "1690 Data science intern jobs in United States",
+   "company": "Glassdoor",
+   "description": "Search Data science intern jobs. Get the right Data science intern job with company ratings & salaries. 1690 open jobs for Data science intern.",
+   "url": "https://www.glassdoor.com/Job/data-science-intern-jobs-SRCH_KO0,19.htm",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-76fd19d52e01",
+   "title": "Work with us - Apple Machine Learning Research",
+   "company": "Apple",
+   "description": "Explore full-time opportunities Internships in Machine Learning and AI Get hands-on machine learning experience with our researchers. Come to Apple as a ...",
+   "url": "https://machinelearning.apple.com/work-with-us",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-5b9e06ac8d28",
+   "title": "2027 AI/ML internship & new graduate job list updated daily",
+   "company": "Github",
+   "description": "This repository is a comprehensive list of AI/ML & Data Science jobs for college students in search of internships or new graduate positions.",
+   "url": "https://github.com/speedyapply/2027-AI-College-Jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-4d15c29c108c",
+   "title": "Now Hiring: 500 Machine Learning Intern Jobs in Texas",
+   "company": "Indeed",
+   "description": "Browse 599 Machine Learning Intern jobs in Texas. $27 - $50 an hour Full-time +1 leveraging Artificial Intelligence (AI) Helping to create machine learning ...",
+   "url": "https://www.indeed.com/q-machine-learning-intern-l-texas-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-fbdc81392acd",
+   "title": "2000+ Machine Learning Internship Jobs in United States",
+   "company": "Linkedin",
+   "description": "Today's top 2000+ Machine Learning Internship jobs in United States. Leverage your professional network, and get hired. New Machine Learning Internship jobs ...",
+   "url": "https://www.linkedin.com/jobs/machine-learning-internship-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-16bf7a422993",
+   "title": "Machine Learning Internships - 135 Intern Jobs in Dec 2026",
+   "company": "Internshala",
+   "description": "Apply for 135 verified machine learning intern jobs! Stipend typically ranges from ₹1,000 to ₹87,500 per month.",
+   "url": "https://internshala.com/internships/machine-learning-internship/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-6a7529b15412",
+   "title": "Machine Learning Internships in USA (1,069 open now!)",
+   "company": "Prosple",
+   "description": "Explore machine learning internships! Gain hands-on AI experience, build real-world models, and kickstart your career in data science and ML. $11k/moNew York",
+   "url": "https://prosple.com/search-jobs/machine-learning-internships-usa-344624",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c9cabea6db97",
+   "title": "Machine Learning Internship jobs in Atlanta, GA",
+   "company": "Indeed",
+   "description": "Browse 13 Machine Learning Internship jobs in Atlanta, GA. $42.69 - $86.50 an hour Internship , and neural networks.",
+   "url": "https://www.indeed.com/q-machine-learning-internship-l-atlanta,-ga-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-67e8a6357f7c",
+   "title": "Remote Machine Learning Engineer Internships",
+   "company": "Remoterocketship",
+   "description": "Search 16 machine learning engineer remote jobs. Apply to flexible positions like deep learning engineer, NLP engineer, LLM engineer. Work anywhere.",
+   "url": "https://www.remoterocketship.com/jobs/machine-learning-engineer/internships/",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-7af9533dc7fe",
+   "title": "Cyber and IT Interns",
+   "company": "Cisa",
+   "description": "CISA is hiring current students enrolled in accredited educational institutions from high school to the graduate level for paid cyber/IT internships.",
+   "url": "https://www.cisa.gov/careers/work-rolescyber-and-it-interns",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-278ae0267ddb",
+   "title": "Cyber Security Internship Jobs, Employment in Plano, TX",
+   "company": "Indeed",
+   "description": "Cybersecurity Internship · $58,400 - $98,200 a year · Full-time · 40 hours per week. Paid Time off and holidays (with up to 3 days of paid time off during ...",
+   "url": "https://www.indeed.com/q-cyber-security-internship-l-plano,-tx-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-3208d109164d",
+   "title": "61 Cyber Security Intern Jobs in Dallas-Fort Worth Metroplex",
+   "company": "Linkedin",
+   "description": "61 Cyber Security Intern jobs in Dallas-Fort Worth Metroplex. (2028 Bachelor's/Master's graduates) Actively Hiring 4 days ago",
+   "url": "https://www.linkedin.com/jobs/cyber-security-intern-jobs-dallas-fort-worth-metroplex",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-382a2fb248c7",
+   "title": "Cybersecurity Internships",
+   "company": "Joinhandshake",
+   "description": "Browse 89+ Cybersecurity Internships. Connect with top employers hiring students and recent grads on Handshake. Apply today! $45,900+/yr",
+   "url": "https://joinhandshake.com/internships/role/cybersecurity/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-e0982ea176ac",
+   "title": "$15-$26/hr Cyber Security Internship Jobs in Plano, TX",
+   "company": "Ziprecruiter",
+   "description": "cyber security internship in Plano, TX is $19.47, Most workers in this role earn between $15.43 and $21.39 per hour, designed to give students or ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Cyber-Security-Internship/-in-Plano,TX",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-0a63d5bc207a",
+   "title": "Cybersecurity Internship Jobs, Employment in Frisco, TX",
+   "company": "Indeed",
+   "description": "Browse 19 Cybersecurity Internship jobs in Frisco, TX. $27 - $50 an hour Full-time +1. Available for a full-time internship for 12 weeks.",
+   "url": "https://www.indeed.com/q-cybersecurity-internship-l-frisco,-tx-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-659c0abec391",
+   "title": "Cybersecurity Internships in USA (774 open now!) - Prosple",
+   "company": "Prosple",
+   "description": "The salary for cyber security interns are from $50,329 to $65,325. Part-time internships require 10 to 20 hours per week through 3 to 4 months. Full-time ...",
+   "url": "https://prosple.com/search-jobs/cyber-security-internships-usa-191327",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-bea5de7dbc8b",
+   "title": "Internships",
+   "company": "Uscyberdefensecenter",
+   "description": "The Core Internship Program is a semester-based, hybrid internship for learners ready to apply their skills in a professional cybersecurity environment.",
+   "url": "https://uscyberdefensecenter.org/internships/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-1e4d6700357f",
+   "title": "REMOTE Cybersecurity Internship Program - Cyber Internship",
+   "company": "Youtube",
+   "description": "https://joshmadakor.te... This video introduces an internship program for cybersecurity students to gain real-world experience and enhance their ...",
+   "url": "https://www.youtube.com/watch?v=YkOZwrHd-aA",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-4cc1d0ed2146",
+   "title": "Web Developer Internship Jobs in Mesa, AZ (NOW HIRING)",
+   "company": "Ziprecruiter",
+   "description": "As of Dec 19, 2026, the average hourly pay for web developer internship in Mesa, AZ is $44.76, Most workers in this role earn between $34.33 and ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Web-Developer-Internship/-in-Mesa,AZ",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-cfc69daa4c67",
+   "title": "Now Hiring: 100 Web Developer Internship Jobs",
+   "company": "Indeed",
+   "description": "Browse 158 Web Developer Internship jobs. New jobs posted today. $18 - $23 an hour Full-time. Comfortable in Python and SQL, $3,500 a month Full-time",
+   "url": "https://www.indeed.com/q-web-developer-internship-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-e54fc94ec106",
+   "title": "26 Web Development Intern Jobs in Greater Phoenix Area",
+   "company": "Linkedin",
+   "description": "26 Web Development Intern Jobs in Greater Phoenix Area · Software Development Spring Internship · Full-Stack Application Development Intern, Summer 2027 · Full- ...",
+   "url": "https://www.linkedin.com/jobs/web-development-intern-jobs-greater-phoenix-area",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-53c33e10812f",
+   "title": "Remote Developer Internships",
+   "company": "Remoterocketship",
+   "description": "Search 75 developer remote jobs. Apply to flexible positions like software engineer, application developer, web developer. Work anywhere.",
+   "url": "https://www.remoterocketship.com/jobs/developer/internships/",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-bd5138f5b37e",
+   "title": "Web Development Internships - 261 Intern Jobs in Dec 2026",
+   "company": "Internshala",
+   "description": "Find Web Development internships (Dec 2026) & browse the latest openings. Apply for 261 verified web development intern jobs!",
+   "url": "https://internshala.com/internships/web-development-internship/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-3c955cbca1eb",
+   "title": "178 Web developer internship jobs in United States",
+   "company": "Glassdoor",
+   "description": "Search Web developer internship jobs in United States with company ratings & salaries. 178 open jobs for Web developer internship in US.",
+   "url": "https://www.glassdoor.com/Job/us-web-developer-internship-jobs-SRCH_IL.0,2_IN1_KO3,27.htm",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-4f2068d91aa3",
+   "title": "2000+ Web Development Intern Jobs in United States",
+   "company": "Linkedin",
+   "description": "2,000+ Web Development Intern Jobs in United States · Full Stack Web Development Internship Program · Software Development Intern · Software Engineering Intern, ...",
+   "url": "https://www.linkedin.com/jobs/web-development-intern-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-dada728bafb9",
+   "title": "Web Developer Intern Jobs in Phoenix, AZ (NOW HIRING)",
+   "company": "Ziprecruiter",
+   "description": "Browse 135 PHOENIX, AZ WEB DEVELOPER INTERN jobs from companies hiring now. New openings posted daily. Apply early, get seen first & 1-click ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Web-Developer-Intern/-in-Phoenix,AZ",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-9805172c1185",
+   "title": "Internship Web Development jobs in Remote",
+   "company": "Indeed",
+   "description": "Browse 9 Internship Web Development job openings from Remote. Discover flexible, work-from-home opportunities on Indeed in fields like tech, admin, ...",
+   "url": "https://www.indeed.com/q-internship-web-development-l-remote-jobs.html",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-c40f05936ae4",
+   "title": "Internship for front-end work, prefer back-end",
+   "company": "Reddit",
+   "description": "Browse 71 Backend Developer Intern jobs. $15 - $30 an hour. From $1 an hour Internship 1 hour per week Develop frontend and backend functionality. Experience ...",
+   "url": "https://www.reddit.com/r/cscareerquestions/comments/4m1b7e/internship_for_frontend_work_prefer_backend/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-91b3b159b910",
+   "title": "Now Hiring: 50 Backend Developer Intern Jobs",
+   "company": "Indeed",
+   "description": "Browse 71 Backend Developer Intern jobs. $15 - $30 an hour. From $1 an hour Internship 1 hour per week Develop frontend and backend functionality. Experience ...",
+   "url": "https://www.indeed.com/q-backend-developer-intern-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-0c75abd92dc2",
+   "title": "$46-$93/hr Backend Developer Internship Jobs in Dallas, TX",
+   "company": "Ziprecruiter",
+   "description": "A Backend Developer Internship is a temporary, hands-on learning opportunity for students or entry-level developers to gain experience in backend ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Backend-Developer-Internship/-in-Dallas,TX",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-1c4e01ca0c84",
+   "title": "Should I go to front end or back end team in my internship",
+   "company": "Reddit",
+   "description": "It’s second week during my first internship as a sophomore and we are asked to decide a sub team to work in. It’s front end or back end. I’ve taken ...",
+   "url": "https://www.reddit.com/r/cscareerquestions/comments/142qsf6/should_i_go_to_front_end_or_back_end_team_in_my/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-685564dfe86a",
+   "title": "Front End Developer Internship Jobs in United States ...",
+   "company": "Linkedin",
+   "description": "Today's top 1000+ Front End Developer Internship jobs in United States. Leverage your professional network, and get hired. New Front End Developer ...",
+   "url": "https://www.linkedin.com/jobs/front-end-developer-internship-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-9529dcb3bc29",
+   "title": "Front-end Developer Internship",
+   "company": "Flolabs",
+   "description": "As a Front-End Developer Intern, you will play a key role in building and optimizing responsive, interactive user interfaces for our cutting-edge applications.",
+   "url": "https://www.flolabs.international/internships/front-end-developer-intern",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-dfc842bd9ebb",
+   "title": "Is it possible to get hired as an intern back-end developer with just Node.js ...",
+   "company": "Quora",
+   "description": "",
+   "url": "https://www.quora.com/Is-it-possible-to-get-hired-as-an-intern-back-end-developer-with-just-Node-js-Express-js-skills-and-no-knowledge-of-front-end-frameworks-or-libraries-like-React-Angular-Vue",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-e93b0761a7f6",
+   "title": "Front End Software Engineer Intern",
+   "company": "Greatfrontend",
+   "description": "As a Front End Engineering intern, you will partner closely with GreatFrontEnd's engineering, product and design teams to conceptualize, scope and build new ...",
+   "url": "https://www.greatfrontend.com/jobs/front-end-software-engineer-intern",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-e52f21f94458",
+   "title": "Front End Development Internships - 70 Intern Jobs in Dec ...",
+   "company": "Internshala",
+   "description": "Find Front End Development internships (Dec 2026) & browse the latest openings. Apply for 70 verified front end development intern jobs!",
+   "url": "https://internshala.com/internships/front-end-development-internship/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-44d854d0f4ab",
+   "title": "10 Backend developer intern jobs in Remote",
+   "company": "Glassdoor",
+   "description": "Web Developer. Remote. ₹10,000 - ₹20,000 (Employer provided). Easy Apply. Understanding of responsive web design. Work on frontend and backend development.",
+   "url": "https://www.glassdoor.com/Job/backend-developer-intern-jobs-SRCH_IS12563_KO0,24.htm",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-ce4ca5d2aa36",
+   "title": "Now Hiring: 25 Mobile Application Developer Intern Jobs",
+   "company": "Indeed",
+   "description": "Browse 31 Mobile Application Developer Intern jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+   "url": "https://www.indeed.com/q-mobile-application-developer-intern-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-14613942237c",
+   "title": "1000+ Mobile Developer Intern Jobs in United States",
+   "company": "Linkedin",
+   "description": "1,000+ Mobile Developer Intern Jobs in United States · Software Engineering Intern, iOS (Summer 2027) · iOS Engineer Intern · Mobile Software Engineer Intern - ...",
+   "url": "https://www.linkedin.com/jobs/mobile-developer-intern-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-61e7aa0f6dda",
+   "title": "App Developer Intern Jobs (NOW HIRING)",
+   "company": "Ziprecruiter",
+   "description": "Browse 135 APP DEVELOPER INTERN jobs ($18-$33/hr) from companies hiring now. New openings posted daily. Apply early, get seen first & 1-click ...",
+   "url": "https://www.ziprecruiter.com/Jobs/App-Developer-Intern",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-daa9a7dd00b0",
+   "title": "Mobile APP developer internship",
+   "company": "Mitmynid",
+   "description": "We are looking for a talented internship of Software Engineer to develop Mobile APPs for Android and iOS. Knowledge of mobile technology stack and client-side ...",
+   "url": "https://www.mitmynid.com/jobs/mobile-app-developer-internship/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-ed276632098b",
+   "title": "92 Mobile developer intern jobs in United States",
+   "company": "Glassdoor",
+   "description": "Search Mobile developer intern jobs. Get the right Mobile developer intern job with company ratings & salaries. 92 open jobs for Mobile developer intern.",
+   "url": "https://www.glassdoor.com/Job/mobile-developer-intern-jobs-SRCH_KO0,23.htm",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-7e6c1f88287a",
+   "title": "42 Mobile App Development Internships",
+   "company": "Internshala",
+   "description": "Find Mobile App Development internships (Dec 2026) & browse the latest openings. Apply for 42 verified mobile app development intern jobs!",
+   "url": "https://internshala.com/internships/mobile-app-development-internship/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-bd69d3199b4d",
+   "title": "Mobile Application Developer Internship",
+   "company": "Tayaricareers",
+   "description": "Join the Tayari engineering team as a Mobile Application Developer Intern. Develop Flutter-powered cross-platform experiences for students across Africa.",
+   "url": "https://tayaricareers.africa/careers/mobile-developer",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-f1c387291874",
+   "title": "Internships at T-Mobile",
+   "company": "T Mobile",
+   "description": "Discover T-Mobile's intern opportunities and gain hands-on experience working on real projects that shape the future of wireless.",
+   "url": "https://careers.t-mobile.com/internship",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-663f9ad1b211",
+   "title": "Mobile App Development Internship Jobs",
+   "company": "Naukri",
+   "description": "Apply To 96 Mobile App Development Internship Jobs Available On Naukri.com, India's No.1 Job Portal. Explore Mobile App Development Internship Job Vacancies ...",
+   "url": "https://www.naukri.com/mobile-app-development-internship-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-668e910a4bcb",
+   "title": "Devops Internship Jobs in United States (833 Open Roles)",
+   "company": "Linkedin",
+   "description": "Today's top 833 Devops Internship jobs in United States. Leverage your professional network, and get hired. New Devops Internship jobs added daily.",
+   "url": "https://www.linkedin.com/jobs/devops-internship-jobs",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-f63a33db0dce",
+   "title": "Now Hiring: 500 Internship Devops Intern Jobs",
+   "company": "Indeed",
+   "description": "The DevOps Intern contributes to one or more defined technology projects during the summer internship. $15 - $30 an hour ・ $41,600 - $65,000 a year ・ $25 - $ ...",
+   "url": "https://www.indeed.com/q-internship-devops-intern-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-30b69774c98b",
+   "title": "DevOps Internship - Feels like not doing any typical ...",
+   "company": "Reddit",
+   "description": "I started my 4-month DevOps internship at a F500 telecom and network company about 2 weeks ago, and I've noticed that it's not the type of ...",
+   "url": "https://www.reddit.com/r/devops/comments/1nepc4m/devops_internship_feels_like_not_doing_any/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-f2f1f2a9e276",
+   "title": "Devops Internship Jobs in Tampa, FL (NOW HIRING)",
+   "company": "Ziprecruiter",
+   "description": "A DevOps Internship is an entry-level position where interns gain hands-on experience in software development and IT operations.",
+   "url": "https://www.ziprecruiter.com/Jobs/Devops-Internship/-in-Tampa,FL",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-fb1a676a4b57",
+   "title": "Remote DevOps Internships | RemoteRocketship.com",
+   "company": "Remoterocketship",
+   "description": "Search 5 devops remote jobs. 1 added this week. Apply to flexible positions like DevSecOps engineer, Azure engineer, AWS engineer. Work anywhere.",
+   "url": "https://www.remoterocketship.com/jobs/devops/internships/",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-bd08056a4c94",
+   "title": "DEVOPS ENGINEER INTERNSHIP – SoftServe Academy",
+   "company": "Softserveinc",
+   "description": "The internship lasts for 3 months and requires 6-8 hours of your time per day. You will take on real DevOps tasks: automating CI/CD, configuring ...",
+   "url": "https://career.softserveinc.com/en-us/technology/course/devops-internship",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-f22b927706c7",
+   "title": "Devops Remote Internships - Dec 2026",
+   "company": "Web3",
+   "description": "Browse 4 Devops Remote Internshipss in Dec 2026 at companies like Dvtrading, Dvtrading, and Bitpanda. Work as a DevOps Engineer Intern - Summer 2027, ...",
+   "url": "https://web3.career/devops+intern+remote-jobs",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-86f93d3bd774",
+   "title": "DevOps Internships in December 2026",
+   "company": "Startup",
+   "description": "Start your DevOps career with an internship at a fast-growing startup. All DevOps jobs All internships. Workplace. On-site. Remote Hybrid. Job type. Full-Time",
+   "url": "https://startup.jobs/roles/devops/internships",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-a8d5cc87c613",
+   "title": "513 devops internship Jobs in Remote, December 2026",
+   "company": "Glassdoor",
+   "description": "Search Devops internship jobs in Remote with company ratings & salaries. 513 open jobs for Devops internship in Remote.",
+   "url": "https://www.glassdoor.com/Job/remote-devops-internship-jobs-SRCH_IL.0,6_IS11047_KO7,24.htm",
+   "location_text": "Remote",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
   },
   {
    "id": "web-0f27bfa8fd66",
@@ -27,6 +817,76 @@
    "company": "Code",
    "description": "Find internships and apprenticeships that give students real-world experience in computer science, software development, and technology careers.",
    "url": "https://code.org/en-US/students/internships-and-apprenticeships",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-178278fef217",
+   "title": "Computer Science Intern jobs in North Carolina",
+   "company": "Indeed",
+   "description": "Browse 502 Computer Science Intern jobs in North Carolina. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+   "url": "https://www.indeed.com/q-computer-science-intern-l-north-carolina-jobs.html",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-08eb18579858",
+   "title": "Computer Science Internships in USA (4,885 open now!)",
+   "company": "Prosple",
+   "description": "Explore top computer science internships. Gain hands-on experience in software development, AI, data science, and more!",
+   "url": "https://prosple.com/search-jobs/computer-science-internships-usa-311287",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-dc978dab6d46",
+   "title": "346 Computer Science Internship Jobs in North Carolina",
+   "company": "Linkedin",
+   "description": "Today's top 346 Computer Science Internship jobs in North Carolina. Leverage your professional network, and get hired. New Computer Science Internship jobs ...",
+   "url": "https://www.linkedin.com/jobs/computer-science-internship-jobs-north-carolina",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-aae0da2ef238",
+   "title": "Computer Science Internships: Your Guide for 2027",
+   "company": "Coursera",
+   "description": "Skills you may need for a computer science internship · Programming languages · Project management · Data analysis and management · Algorithms and data structures.",
+   "url": "https://www.coursera.org/articles/computer-science-internships",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-145ea30f577b",
+   "title": "Computer Science High School Internship Program",
+   "company": "Ncsu",
+   "description": "Participate in a computing boot-camp to hone your skills in advanced block-based programming environments and generativeAI. · Beta test and provide feedback on ...",
+   "url": "https://cereal.wordpress.ncsu.edu/projects/computer-science-high-school-internship-program/",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-53f52f62894a",
+   "title": "Computer Science Internship Jobs in North Carolina",
+   "company": "Ziprecruiter",
+   "description": "Browse 135 COMPUTER SCIENCE INTERNSHIP jobs hiring now in NORTH CAROLINA. New openings posted daily. Apply early, get seen first & 1-click ...",
+   "url": "https://www.ziprecruiter.com/Jobs/Computer-Science-Internship/--in-North-Carolina",
+   "location_text": "",
+   "source": "web-search",
+   "last_seen": "2026-12-24T13:01:12.555730+00:00"
+  },
+  {
+   "id": "web-0058fe0847ff",
+   "title": "Computer science internship jobs",
+   "company": "Indeed",
+   "description": "Browse 4710 Computer Science Internship jobs. Up to $1,000 a month Internship 15 to 25 hours per week ・ $25.50 - $45.00 an hour ・ $20 - $25 an hour Internship",
+   "url": "https://www.indeed.com/q-computer-science-internship-jobs.html",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -97,16 +957,6 @@
    "company": "Nsa",
    "description": "We offer internships in: Super Intelligence; Computer Science; Cybersecurity. Engineering; Mathematics. Language and Intelligence ...",
    "url": "https://www.nsa.gov/Careers/Student-Programs/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-bc467fdeee90",
-   "title": "speedyapply/2027-SWE-College-Jobs: 2027 SWE internship & new graduate job list updated daily",
-   "company": "Github",
-   "description": "This repository is a comprehensive list of Software Engineering jobs for college students in search of internships or new graduate positions. The positions are ...",
-   "url": "https://github.com/speedyapply/2027-SWE-College-Jobs",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -202,26 +1052,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-073d9bebe796",
-   "title": "Data Science Internships",
-   "company": "Joinhandshake",
-   "description": "Browse 345+ Data Science Internships. Connect with top employers hiring students and recent grads on Handshake. Data Engineering Intern $25+/hr • Internship ...",
-   "url": "https://joinhandshake.com/internships/role/data-science/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-fe43dfcdf3ed",
-   "title": "Data Science Intern jobs",
-   "company": "Indeed",
-   "description": "Browse 4318 Data Science Intern jobs. $20.53 - $34.23 an hour Internship. Conduct research to support data science initiatives and project objectives. 18 years ...",
-   "url": "https://www.indeed.com/q-data-science-intern-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-ab366ee062c9",
    "title": "Current Master's - Data Science Internship - Summer 2027",
    "company": "Capitalonecareers",
@@ -282,16 +1112,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-a3496c0595d9",
-   "title": "Data Science Intern Jobs in United States (5000+ Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 5000+ Data Science Intern jobs in United States. Leverage your professional network, and get hired. New Data Science Intern jobs added daily.",
-   "url": "https://www.linkedin.com/jobs/data-science-intern-jobs",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-90636ef8fe5f",
    "title": "Remote Data Science Internship Placement Program - Mignone Center for Career Success",
    "company": "Harvard",
@@ -312,41 +1132,11 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-76fd19d52e01",
-   "title": "Work with us - Apple Machine Learning Research",
-   "company": "Apple",
-   "description": "Explore full-time opportunities Internships in Machine Learning and AI Get hands-on machine learning experience with our researchers. Come to Apple as a ...",
-   "url": "https://machinelearning.apple.com/work-with-us",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-d45a1f9b5c14",
-   "title": "Machine Learning Internship Jobs in United States (2000+ Open Roles)",
-   "company": "Linkedin",
-   "description": "2,000+ Machine Learning Internship Jobs in United States · Data Science - Intern (Summer 2027) · Internship-Algorithm/Deep Learning · PhD Machine Learning Engineer ...",
-   "url": "https://www.linkedin.com/jobs/machine-learning-internship-jobs",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-50fa8996f516",
    "title": "Machine Learning Engineer Internship, New York",
    "company": "Janestreet",
    "description": "An undergraduate or PhD student with practical experience training an ML model, working on an ML library, or optimizing an ML workflow. Base salary is $300,000.",
    "url": "https://www.janestreet.com/join-jane-street/position/8611307002/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-5b9e06ac8d28",
-   "title": "2027 AI/ML internship & new graduate job list updated daily",
-   "company": "Github",
-   "description": "This repository is a comprehensive list of AI/ML & Data Science jobs for college students in search of internships or new graduate positions.",
-   "url": "https://github.com/speedyapply/2027-AI-College-Jobs",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -372,42 +1162,12 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-47c387d53892",
-   "title": "Machine Learning Internships in USA (1,043 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "Explore machine learning internships! Gain hands-on AI experience, build real-world models, and kickstart your career in data science and ML.",
-   "url": "https://prosple.com/search-jobs/machine-learning-internships-usa-344624",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-db867c897571",
    "title": "Flexible Machine Learning Internship Remote Work Jobs",
    "company": "Indeed",
    "description": "Browse 51 Machine Learning Internship Remote Work job openings. Discover flexible, work-from-home opportunities on Indeed in fields like tech, admin, ...",
    "url": "https://www.indeed.com/q-machine-learning-internship-remote-work-jobs.html",
    "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-7af9533dc7fe",
-   "title": "Cyber and IT Interns",
-   "company": "Cisa",
-   "description": "As a CISA cyber intern, you will grow your skills and enhance your career potential, as you work closely with cyber professionals on mission-focused projects.",
-   "url": "https://www.cisa.gov/careers/work-rolescyber-and-it-interns",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-382a2fb248c7",
-   "title": "Cybersecurity Internships",
-   "company": "Joinhandshake",
-   "description": "Browse 89+ Cybersecurity Internships. Connect with top employers hiring students and recent grads on Handshake. Apply today!",
-   "url": "https://joinhandshake.com/internships/role/cybersecurity/",
-   "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
@@ -462,16 +1222,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-659c0abec391",
-   "title": "Cybersecurity Internships in USA (774 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "With an internship in cyber security, you'll find out firsthand why this job is highly sought after while learning what it takes to make it in the industry.",
-   "url": "https://prosple.com/search-jobs/cyber-security-internships-usa-191327",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-85d0b634f7eb",
    "title": "Cybersecurity & Defense Internship",
    "company": "Lichangesummer",
@@ -487,26 +1237,6 @@
    "company": "Interninsider",
    "description": "772 open internships for Cybersecurity students from 509 companies, updated continuously. Read the full posting free, then apply on Intern Insider.",
    "url": "https://interninsider.me/internships/fields/cybersecurity",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-cfc69daa4c67",
-   "title": "Now Hiring: 100 Web Developer Internship Jobs",
-   "company": "Indeed",
-   "description": "Browse 160 Web Developer Internship jobs. $30 an hour . Comfortable in Python and SQL, a web framework in any language.",
-   "url": "https://www.indeed.com/q-web-developer-internship-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-a840f896da3f",
-   "title": "Web Development Intern Jobs in United States (2000+ Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 2000+ Web Development Intern jobs in United States. Leverage your professional network, and get hired. Actively Hiring 1 day ago",
-   "url": "https://www.linkedin.com/jobs/web-development-intern-jobs",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -532,16 +1262,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-1b4c316ed886",
-   "title": "Web Development Internships - 265 Intern Jobs in Dec 2026",
-   "company": "Internshala",
-   "description": "Currently, there are 265 active Web Development internship vacancies from 307 companies across key sector(s) such as IT/Technology, Education/Teaching/Training,",
-   "url": "https://internshala.com/internships/web-development-internship/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-56fd065ebbbe",
    "title": "116 Web developer internship remote jobs in United States",
    "company": "Glassdoor",
@@ -562,16 +1282,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-53c33e10812f",
-   "title": "Remote Developer Internships",
-   "company": "Remoterocketship",
-   "description": "Search 77 developer remote jobs. Apply to flexible positions like software engineer, application developer, web developer. Work anywhere.",
-   "url": "https://www.remoterocketship.com/jobs/developer/internships/",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-0b7e028b87bc",
    "title": "$34-$70/hr Html Css Web Developer Internship Remote Jobs",
    "company": "Ziprecruiter",
@@ -587,16 +1297,6 @@
    "company": "Ibm",
    "description": "Come start like an IBMer. Being an intern at IBM is no small feat. From day one, you'll make important contributions and collaborate on major projects.",
    "url": "https://www.ibm.com/careers/internships",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-7a0482e64fea",
-   "title": "Now Hiring: 75 Backend Developer Intern Jobs",
-   "company": "Indeed",
-   "description": "Browse 77 Backend Developer Intern jobs. maintaining backend services and APIs. $15 - $30 an hour. From $1 an hour Internship 1 hour per week Develop frontend ...",
-   "url": "https://www.indeed.com/q-backend-developer-intern-jobs.html",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -627,16 +1327,6 @@
    "company": "Indeed",
    "description": "Browse 1440 Frontend Intern jobs. New jobs posted today. Pay: $3.00 - $5.00 per hour.",
    "url": "https://www.indeed.com/q-frontend-intern-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-23e866e0230c",
-   "title": "Should I go to front end or back end team in my internship : r/cscareerquestions",
-   "company": "Reddit",
-   "description": "It’s second week during my first internship as a sophomore and we are asked to decide a sub team to work in. It’s front end or back end. I’ve taken ...",
-   "url": "https://www.reddit.com/r/cscareerquestions/comments/142qsf6/should_i_go_to_front_end_or_back_end_team_in_my/",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -682,26 +1372,6 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-ce4ca5d2aa36",
-   "title": "Now Hiring: 25 Mobile Application Developer Intern Jobs",
-   "company": "Indeed",
-   "description": "Browse 36 Mobile Application Developer Intern jobs. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-mobile-application-developer-intern-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-543f288ba22e",
-   "title": "Mobile Developer Intern Jobs in United States (1000+ Open Roles)",
-   "company": "Linkedin",
-   "description": "1,000+ Mobile Developer Intern Jobs in United States · Mobile App Developer Intern · Software Engineering Intern, iOS (Summer 2027) · iOS Engineer Intern · Mobile ...",
-   "url": "https://www.linkedin.com/jobs/mobile-developer-intern-jobs",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-1ebb067f83bf",
    "title": "Mobile app developer intern jobs",
    "company": "Indeed",
@@ -717,26 +1387,6 @@
    "company": "Ziprecruiter",
    "description": "A Mobile Application Developer Intern is an entry-level role where you assist in designing, coding, testing, and debugging mobile apps for ...",
    "url": "https://www.ziprecruiter.com/Jobs/Mobile-Application-Developer-Intern",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-ed276632098b",
-   "title": "92 Mobile developer intern jobs in United States",
-   "company": "Glassdoor",
-   "description": "Mobile App Developer Intern. Manassas, VA. $39K - $70K (Glassdoor est.) Easy Apply. Currently enrolled in a bachelor's or master's program in computer science ...",
-   "url": "https://www.glassdoor.com/Job/mobile-developer-intern-jobs-SRCH_KO0,23.htm",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-236b2433a225",
-   "title": "Mobile App Development Internships - 38 Intern Jobs in Dec 2026",
-   "company": "Internshala",
-   "description": "Find Mobile App Development internships (Dec 2026) & browse the latest openings. Apply for 38 verified mobile app development intern jobs!",
-   "url": "https://internshala.com/internships/mobile-app-development-internship/",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -772,81 +1422,11 @@
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
   },
   {
-   "id": "web-a8f2ecf50e91",
-   "title": "$18-$33/hr App Developer Intern Jobs (NOW HIRING) Dec 2026",
-   "company": "Ziprecruiter",
-   "description": "An App Developer Intern is a temporary position where individuals gain hands-on experience in designing, coding, testing, and maintaining mobile ...",
-   "url": "https://www.ziprecruiter.com/Jobs/App-Developer-Intern",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-f9ef1abf9720",
-   "title": "Now Hiring: 75 Internship Devops Intern Jobs",
-   "company": "Indeed",
-   "description": "Browse 85 Internship Devops Intern jobs. $18.60 - $23.00 an hour. The DevOps Intern contributes to one or more defined technology projects during the summer ...",
-   "url": "https://www.indeed.com/q-internship-devops-intern-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-88df228cf216",
-   "title": "Devops Internship Jobs in United States (818 Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 818 Devops Internship jobs in United States. Leverage your professional network, and get hired. New Devops Internship jobs added daily.",
-   "url": "https://www.linkedin.com/jobs/devops-internship-jobs",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-bd08056a4c94",
-   "title": "DEVOPS ENGINEER INTERNSHIP – SoftServe Academy",
-   "company": "Softserveinc",
-   "description": "The internship lasts for 3 months and requires 6-8 hours of your time per day. 2 From the very first weeks, you will work on a project in a team using the Scrum",
-   "url": "https://career.softserveinc.com/en-us/technology/course/devops-internship",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-a8d5cc87c613",
-   "title": "513 devops internship Jobs in Remote, December 2026",
-   "company": "Glassdoor",
-   "description": "513 open jobs for Devops internship in Remote. Architect and DevOps Intern Apprentice Washington, VA $83K - $147K (Glassdoor est.) DevOps Specialist Remote $37 ...",
-   "url": "https://www.glassdoor.com/Job/remote-devops-internship-jobs-SRCH_IL.0,6_IS11047_KO7,24.htm",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-fb1a676a4b57",
-   "title": "Remote DevOps Internships | RemoteRocketship.com",
-   "company": "Remoterocketship",
-   "description": "Search 5 devops remote jobs. Apply to flexible positions like DevSecOps engineer, Azure engineer, AWS engineer. Work anywhere.",
-   "url": "https://www.remoterocketship.com/jobs/devops/internships/",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
    "id": "web-a1ec2aeba5c3",
    "title": "DevOps Internship Team (DO IT) - LLNL Computing",
    "company": "Llnl",
    "description": "This 9-week paid internship with Livermore Computing (LC) is designed for undergraduate students. It will expose you to software lifecycle, DevOps tools, and ...",
    "url": "https://computing.llnl.gov/careers/interns/doit",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-23T12:57:00.853179+00:00"
-  },
-  {
-   "id": "web-7fcd04e69db6",
-   "title": "DevOps Internship - Feels like not doing any typical DevOps work",
-   "company": "Reddit",
-   "description": "DevOps is not an entry level role in the first place. I havent even heard of “internships” on devops roles. If it's really an internship, then ...",
-   "url": "https://www.reddit.com/r/devops/comments/1nepc4m/devops_internship_feels_like_not_doing_any/",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-23T12:57:00.853179+00:00"
@@ -972,16 +1552,6 @@
    "last_seen": "2026-12-22T13:17:27.294920+00:00"
   },
   {
-   "id": "web-fe3d3bb28318",
-   "title": "Software Engineer - Intern (US)",
-   "company": "Citadelsecurities",
-   "description": "As an intern, you'll get to challenge the impossible in technology through an 11-week program that will allow you to collaborate and connect with senior team ...",
-   "url": "https://www.citadelsecurities.com/careers/details/software-engineer-intern-us/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-22T13:17:27.294920+00:00"
-  },
-  {
    "id": "web-0cc48835509c",
    "title": "Machine Learning Intern Jobs in United States (2000+ Open Roles)",
    "company": "Linkedin",
@@ -1007,16 +1577,6 @@
    "company": "Codectechnologies",
    "description": "Web Developer Internship -1-Month Syllabus. Week 1: Foundations and Basics. HTML Fundamentals. Introduction to HTML; Basic HTML Tags; Creating Forms and ...",
    "url": "https://codectechnologies.in/courses/1-month-web-developer-internship/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-22T13:17:27.294920+00:00"
-  },
-  {
-   "id": "web-685564dfe86a",
-   "title": "Front End Developer Internship Jobs in United States ...",
-   "company": "Linkedin",
-   "description": "Today's top 1000+ Front End Developer Internship jobs in United States. Leverage your professional network, and get hired.",
-   "url": "https://www.linkedin.com/jobs/front-end-developer-internship-jobs",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-22T13:17:27.294920+00:00"
@@ -1212,16 +1772,6 @@
    "last_seen": "2026-12-21T13:55:51.225927+00:00"
   },
   {
-   "id": "web-145ea30f577b",
-   "title": "Computer Science High School Internship Program",
-   "company": "Ncsu",
-   "description": "Participate in a computing boot-camp to hone your skills in advanced block-based programming environments and generativeAI. Put your new skills to use and guide ...",
-   "url": "https://cereal.wordpress.ncsu.edu/projects/computer-science-high-school-internship-program/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-21T13:55:51.225927+00:00"
-  },
-  {
    "id": "web-22cf4138cd86",
    "title": "25 Computer Science Internship Jobs in Naperville, IL",
    "company": "Indeed",
@@ -1257,26 +1807,6 @@
    "company": "Linkedin",
    "description": "656 Data Science Intern Jobs in New York · 2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research · 2027 GTB Advisory Data and AI Summer Internship.",
    "url": "https://www.linkedin.com/jobs/data-science-intern-jobs-new-york",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-21T13:55:51.225927+00:00"
-  },
-  {
-   "id": "web-c16210326552",
-   "title": "Data Science Internship Program",
-   "company": "Masslifesciences",
-   "description": "The program is intended to provide opportunities for intern exposure to advanced data analytics and data science applications to the life sciences. Prospective ...",
-   "url": "https://www.masslifesciences.com/programs/datascienceinternshipchallenge/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-21T13:55:51.225927+00:00"
-  },
-  {
-   "id": "web-dad7801b880d",
-   "title": "Data Science Internships in USA (4,510 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "Data Science Intern - Summer 2027. Green Bay. C. Capital Technology Group. Summer Internship - Data Engineering and Data Science. $800-900/wkSilver Spring. G.",
-   "url": "https://prosple.com/search-jobs/data-science-internships-usa-311311",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-21T13:55:51.225927+00:00"
@@ -1358,16 +1888,6 @@
    "description": "Ready to apply for Mobile App Developer Intern? Submit your profile and resume. Our engineering team reviews every application thoroughly.",
    "url": "https://tech.genmitra.com/careers/mobile-app-developer",
    "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-21T13:55:51.225927+00:00"
-  },
-  {
-   "id": "web-86f93d3bd774",
-   "title": "DevOps Internships in December 2026",
-   "company": "Startup",
-   "description": "DevOps Internships ; Workplace. On-site. Remote ; Job type. Full-Time Part-Time ; Anytime. Last 24 hours. Last 7 days ; Experience. Experience 0–1 years",
-   "url": "https://startup.jobs/roles/devops/internships",
-   "location_text": "Remote",
    "source": "web-search",
    "last_seen": "2026-12-21T13:55:51.225927+00:00"
   },
@@ -1612,16 +2132,6 @@
    "last_seen": "2026-12-18T11:50:32.965259+00:00"
   },
   {
-   "id": "web-9805172c1185",
-   "title": "Internship Web Development jobs in Remote",
-   "company": "Indeed",
-   "description": "Browse 14 Internship Web Development job openings from Remote. Discover flexible, work-from-home opportunities on Indeed in fields like tech, admin, ...",
-   "url": "https://www.indeed.com/q-internship-web-development-l-remote-jobs.html",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-18T11:50:32.965259+00:00"
-  },
-  {
    "id": "web-ab0b93dea378",
    "title": "168 Work From Home Web Development Internships",
    "company": "Internshala",
@@ -1667,16 +2177,6 @@
    "company": "Prospect Equities",
    "description": "The internships focus on building user-friendly web applications and robust backend systems, providing hands-on experience in modern development practices.",
    "url": "https://offerpilotai.com/job/prospect-equities-backend-frontend-develope-5ubh2wi002",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-18T11:50:32.965259+00:00"
-  },
-  {
-   "id": "web-f0482756d2db",
-   "title": "Front End Development Internships - 78 Intern Jobs in Dec 2026",
-   "company": "Internshala",
-   "description": "Find Front End Development internships (Dec 2026) & browse the latest openings. Apply for 78 verified front end development intern jobs!",
-   "url": "https://internshala.com/internships/front-end-development-internship/",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-18T11:50:32.965259+00:00"
@@ -1942,36 +2442,6 @@
    "last_seen": "2026-12-17T12:11:46.606451+00:00"
   },
   {
-   "id": "web-ce8df3707a50",
-   "title": "Now Hiring: 25 Machine Learning Internship Jobs in Atlanta, GA",
-   "company": "Indeed",
-   "description": "Browse 31 Machine Learning Internship jobs in Atlanta, GA. Build, train, and evaluate machine learning and deep learning models using techniques such as ...",
-   "url": "https://www.indeed.com/q-machine-learning-internship-l-atlanta,-ga-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
-   "id": "web-a9d7fbf489e8",
-   "title": "Machine Learning Internships - 136 Intern Jobs in Dec 2026",
-   "company": "Internshala",
-   "description": "Find Machine Learning internships (Dec 2026) & browse the latest openings. Apply for 136 verified machine learning intern jobs!",
-   "url": "https://internshala.com/internships/machine-learning-internship/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
-   "id": "web-67e8a6357f7c",
-   "title": "Remote Machine Learning Engineer Internships",
-   "company": "Remoterocketship",
-   "description": "Search 16 machine learning engineer remote jobs. 2 added this week. Apply to flexible positions like deep learning engineer, NLP engineer, LLM engineer.",
-   "url": "https://www.remoterocketship.com/jobs/machine-learning-engineer/internships/",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
    "id": "web-709b4a4beef9",
    "title": "Undergraduate Machine Learning Internship Jobs in Tennessee",
    "company": "Ziprecruiter",
@@ -2092,16 +2562,6 @@
    "last_seen": "2026-12-17T12:11:46.606451+00:00"
   },
   {
-   "id": "web-76d52161d6e6",
-   "title": "178 web developer internship Jobs in United States, November 2026",
-   "company": "Glassdoor",
-   "description": "Search Web developer internship jobs in United States with company ratings & salaries. 178 open jobs for Web developer internship in US.",
-   "url": "https://www.glassdoor.com/Job/us-web-developer-internship-jobs-SRCH_IL.0,2_IN1_KO3,27.htm",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
    "id": "web-4895df161689",
    "title": "Web Developer Internships in USA (267 open now!) - Prosple",
    "company": "Prosple",
@@ -2132,31 +2592,11 @@
    "last_seen": "2026-12-17T12:11:46.606451+00:00"
   },
   {
-   "id": "web-9529dcb3bc29",
-   "title": "Front-end Developer Internship",
-   "company": "Flolabs",
-   "description": "As a Front-End Developer Intern, you will play a key role in building and optimizing responsive, interactive user interfaces for our cutting-edge applications.",
-   "url": "https://www.flolabs.international/internships/front-end-developer-intern",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
    "id": "web-b551f94444fc",
    "title": "133 Front end developer intern jobs in United States",
    "company": "Glassdoor",
    "description": "Search Front end developer intern jobs. Get the right Front end developer intern job with company ratings & salaries. 133 open jobs for Front end developer ...",
    "url": "https://www.glassdoor.com/Job/front-end-developer-intern-jobs-SRCH_KO0,26.htm",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
-   "id": "web-e93b0761a7f6",
-   "title": "Front End Software Engineer Intern",
-   "company": "Greatfrontend",
-   "description": "As a Front End Engineering intern, you will partner closely with GreatFrontEnd's engineering, product and design teams to conceptualize, scope and build new ...",
-   "url": "https://www.greatfrontend.com/jobs/front-end-software-engineer-intern",
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-17T12:11:46.606451+00:00"
@@ -2178,16 +2618,6 @@
    "description": "Responsibilities: Help develop front-end features using HTML, CSS, and JavaScript. Collaborate with designers and back-end developers to implement responsive UI ...",
    "url": "https://jobs.experian.com/job/frontend-software-engineer-summer-intern-remote-and-paid-in-united-states-jid-3342",
    "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-17T12:11:46.606451+00:00"
-  },
-  {
-   "id": "web-663f9ad1b211",
-   "title": "Mobile App Development Internship Jobs",
-   "company": "Naukri",
-   "description": "Apply To 96 Mobile App Development Internship Jobs Available On Naukri.com, India's No.1 Job Portal. Explore Mobile App Development Internship Job Vacancies ...",
-   "url": "https://www.naukri.com/mobile-app-development-internship-jobs",
-   "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-17T12:11:46.606451+00:00"
   },
@@ -2570,436 +3000,6 @@
    "location_text": "",
    "source": "web-search",
    "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-e487f8348386",
-   "title": "Data Science Summer Intern (Remote & Paid) job in United States",
-   "company": "Experian",
-   "description": "$45.00/hr - $55.00/hr. This vacancy has now expired. This position requires background and knowledge in machine learning and data mining.",
-   "url": "https://jobs.experian.com/job/data-science-summer-intern-remote-and-paid-in-united-states-jid-3526",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-e82fa44794e5",
-   "title": "390 Top Data Science & Analytics Internships 2027",
-   "company": "Simplify",
-   "description": "Gain hands-on experience in areas such as data analysis, machine learning, and statistical modeling through paid internships with top companies across ...",
-   "url": "https://simplify.jobs/l/Data-Analytics-Internships",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-856d0cb1d41b",
-   "title": "Data Science Internships Atlanta (105 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "Data Science Internships Atlanta (105 open now!) USD 34-41 / Hour Hiring students from IT & Computer Science. Start Date 1 Mar 2028",
-   "url": "https://prosple.com/data-science-internships-atlanta",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-b1ba53dd29b3",
-   "title": "How to Land a Data Science Internship: Your 2027 Guide",
-   "company": "Coursera",
-   "description": "To get a data science internship, submit your application well before the deadline, apply to multiple opportunities, create a portfolio, and ...",
-   "url": "https://www.coursera.org/articles/data-science-internship",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-4d15c29c108c",
-   "title": "Now Hiring: 500 Machine Learning Intern Jobs in Texas",
-   "company": "Indeed",
-   "description": "Browse 591 Machine Learning Intern jobs in Texas. $27 - $50 an hour Full-time. An understanding of AI and machine learning concepts",
-   "url": "https://www.indeed.com/q-machine-learning-intern-l-texas-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-d1dec747c2f3",
-   "title": "$38k-$69k Machine Learning Intern Jobs in San Jose, CA",
-   "company": "Ziprecruiter",
-   "description": "A Machine Learning Intern assists with developing, testing, and deploying machine learning models under the supervision of experienced data ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Machine-Learning-Intern/-in-San-Jose,CA",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-a5268bd29436",
-   "title": "223 Machine Learning Internship Jobs in Los Angeles Metropolitan Area",
-   "company": "Linkedin",
-   "description": "Today's top 223 Machine Learning Internship jobs in Los Angeles Metropolitan Area. Leverage your professional network, and get hired. New Machine Learning ...",
-   "url": "https://www.linkedin.com/jobs/machine-learning-internship-jobs-los-angeles-metropolitan-area",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-436ab7868ab1",
-   "title": "Machine Learning Internships in USA (1385 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "Explore machine learning internships! Gain hands-on AI experience, build real-world models, and kickstart your career in data science and ...",
-   "url": "https://prosple.com/machine-learning-internships-usa",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-bd119826ffe5",
-   "title": "Now Hiring: 600 Cybersecurity Intern Jobs in California",
-   "company": "Indeed",
-   "description": "Browse 675 Cybersecurity Intern jobs in California. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-cybersecurity-intern-l-california-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-105d4628fb41",
-   "title": "$15-$93/hr Cyber Security Internship Jobs in Orlando, FL",
-   "company": "Ziprecruiter",
-   "description": "Browse 135 ORLANDO, FL CYBER SECURITY INTERNSHIP jobs ($15-$93/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Cyber-Security-Internship/-in-Orlando,FL",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-cbb1e4213a0c",
-   "title": "Now Hiring: 300 Cyber Security Intern Jobs in New York, NY",
-   "company": "Indeed",
-   "description": "Browse 350 Cyber Security Intern jobs in New York, NY. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-cyber-security-intern-l-new-york,-ny-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-97171cdb2e45",
-   "title": "Cybersecurity Internship Program",
-   "company": "Dhs",
-   "description": "The Cybersecurity Internship Program gives current students an opportunity to work with cyber leaders with the U.S. Department of Homeland ...",
-   "url": "https://www.dhs.gov/homeland-security-careers/cybersecurity-internship-program",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-1e4d6700357f",
-   "title": "REMOTE Cybersecurity Internship Program - Cyber Internship",
-   "company": "Youtube",
-   "description": "https://joshmadakor.te... This video introduces an internship program for cybersecurity students to gain real-world experience and enhance their ...",
-   "url": "https://www.youtube.com/watch?v=YkOZwrHd-aA",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-8661e70dbf6e",
-   "title": "$35-$66/hr Web Developer Internship Jobs in Fairfax, VA",
-   "company": "Ziprecruiter",
-   "description": "Browse 387 FAIRFAX, VA WEB DEVELOPER INTERNSHIP jobs ($35-$66/hr) hiring now. New openings posted daily. Apply early, get seen first & 1-click ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Web-Developer-Internship/-in-Fairfax,VA",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-264c412f9246",
-   "title": "Now Hiring: 400 Web Developer Intern Jobs in Fairfax, VA",
-   "company": "Indeed",
-   "description": "Browse 496 Web Developer Intern jobs in Fairfax, VA. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-web-developer-intern-l-fairfax,-va-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-632c74bcd341",
-   "title": "Web Developer Internship No Experience Jobs Washington, DC",
-   "company": "Ziprecruiter",
-   "description": "Browse 1000+ WASHINGTON, DC WEB DEVELOPER INTERNSHIP NO EXPERIENCE jobs ($39-$73/hr). New openings daily. Apply early, get seen first ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Web-Developer-Internship-No-Experience/-in-Washington,DC",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-e35e4e74f64a",
-   "title": "Web Developer Intern Job - Internshiphub - Arlington, Virginia ...",
-   "company": "Monster",
-   "description": "As a Web Developer Intern, you'll collaborate with our design and development teams to build, test, and deploy responsive websites and web apps. This internship ...",
-   "url": "https://www.monster.com/job-openings/web-developer-intern-arlington-va--a9d31cb5-a9af-4db3-9d27-80a465c3f5df",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-c4451d5523c0",
-   "title": "Internship Front End Jobs in United States (2000+ Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 2000+ Internship Front End jobs in United States. Leverage your professional network, and get hired. New Internship Front End jobs added daily.",
-   "url": "https://www.linkedin.com/jobs/internship-front-end-jobs",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-daa9a7dd00b0",
-   "title": "Mobile APP developer internship",
-   "company": "Mitmynid",
-   "description": "We are looking for a talented internship of Software Engineer to develop Mobile APPs for Android and iOS. Knowledge of mobile technology stack and client-side ...",
-   "url": "https://www.mitmynid.com/jobs/mobile-app-developer-internship/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-f1c387291874",
-   "title": "Internships at T-Mobile",
-   "company": "T Mobile",
-   "description": "Discover T-Mobile's intern opportunities and gain hands-on experience working on real projects that shape the future of wireless.",
-   "url": "https://careers.t-mobile.com/internship",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-70b922a89203",
-   "title": "Mobile Developer Intern Jobs, Employment in California",
-   "company": "Indeed",
-   "description": "Browse 14 Mobile Developer Intern jobs in California. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-mobile-developer-intern-l-california-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-8bd70df57a4a",
-   "title": "$17-$32/hr Mobile Developer Internship Jobs in Atlanta, GA",
-   "company": "Ziprecruiter",
-   "description": "Browse 49 ATLANTA, GA MOBILE DEVELOPER INTERNSHIP jobs ($17-$32/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Mobile-Developer-Internship/-in-Atlanta,GA",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-e2c5cfdb1df6",
-   "title": "$15-$24/hr Devops Engineer Intern Jobs in Atlanta, GA",
-   "company": "Ziprecruiter",
-   "description": "A DevOps Engineer Intern is an entry-level role where you assist in automating and streamlining software development and IT operations. You work ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Devops-Engineer-Intern/-in-Atlanta,GA",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-f07c600ec2db",
-   "title": "$15-$25/hr Internship Devops Engineer Jobs in Columbus, OH",
-   "company": "Ziprecruiter",
-   "description": "($15-$25/hr) hiring now. the average hourly pay for internship devops engineer in Columbus, OH is $18.66, Most workers in this role earn between ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Internship-Devops-Engineer/-in-Columbus,OH",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-08416aab4cf8",
-   "title": "$17-$28/hr Devops Engineer Intern Jobs New York (NOW HIRING)",
-   "company": "Ziprecruiter",
-   "description": "A DevOps Engineer Intern is an entry-level role where you assist in automating and streamlining software development and IT operations. You work ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Devops-Engineer-Intern/--in-New-York",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-76636ce6587d",
-   "title": "$15-$24/hr Devops Engineer Intern Jobs in Cincinnati, OH",
-   "company": "Ziprecruiter",
-   "description": "A DevOps Engineer Intern is an entry-level role where you assist in automating and streamlining software development and IT operations. You work ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Devops-Engineer-Intern/-in-Cincinnati,OH",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-7131f8b870fa",
-   "title": "3877 Devops internship jobs in United States",
-   "company": "Glassdoor",
-   "description": "Search Devops internship jobs. Get the right Devops internship job with company ratings & salaries. 3877 open jobs for Devops internship.",
-   "url": "https://www.glassdoor.com/Job/devops-internship-jobs-SRCH_KO0,17.htm",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-07a94283085e",
-   "title": "Computer Science Internships in New York, NY",
-   "company": "Joinhandshake",
-   "description": "Browse 48+ Computer Science Internships in New York, NY. Connect with top New York employers hiring students and recent grads on Handshake. Apply today!",
-   "url": "https://joinhandshake.com/internships/new-york-ny/computer-science/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-a513a3f239e7",
-   "title": "$16-$52/hr Computer Science Internship Jobs in New York, NY",
-   "company": "Ziprecruiter",
-   "description": "Browse 135 NEW YORK, NY COMPUTER SCIENCE INTERNSHIP jobs ($16-$52/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Computer-Science-Internship/-in-New-York,NY",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-4c019cc19a4a",
-   "title": "Computer Science Internship Jobs in New York (973 Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 973 Computer Science Internship jobs in New York. Leverage your professional network, and get hired. New Computer Science Internship jobs added ...",
-   "url": "https://www.linkedin.com/jobs/computer-science-internship-jobs-new-york",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-9cdcc253c947",
-   "title": "Internships and Jobs | Computer Science | University of Illinois Chicago",
-   "company": "Uic",
-   "description": "Stay career-minded while in school. This page is designed to help CS students focus on the events, listings, and resources that align with their chosen field.",
-   "url": "https://cs.uic.edu/undergraduate/internships-and-jobs/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-407d9c93828f",
-   "title": "Computer science internship jobs in New York, NY",
-   "company": "Indeed",
-   "description": "Browse 228 Computer Science Internship jobs in New York, NY. $21.63 - $30.65 an hour ・ $27 an hour Internship ・ full-time internship based",
-   "url": "https://www.indeed.com/q-computer-science-internship-l-new-york,-ny-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-fad06ef748f6",
-   "title": "2026 Computer Science Internships in New York, NY",
-   "company": "Wayup",
-   "description": "With an internship in computer science, you will also be able to explore one of the many sub-fields such as computer graphics, computational problems, software ...",
-   "url": "https://www.wayup.com/s/internships/computer-science/new-york-ny/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-76c1cf6a85ca",
-   "title": "Computer Science Internships in New York",
-   "company": "Theinterngroup",
-   "description": "Our computer science internship program in New York has everything you need to boost your career. Apply for a New York computer science internship today!",
-   "url": "https://theinterngroup.com/featured-roles/computer-science-internships-in-new-york/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T16:33:44.083551+00:00"
-  },
-  {
-   "id": "web-18aeb8e213e6",
-   "title": "$11-$46/hr Computer Science Internship Jobs in Charlotte, NC",
-   "company": "Ziprecruiter",
-   "description": "Browse 947 CHARLOTTE, NC COMPUTER SCIENCE INTERNSHIP jobs ($11-$46/hr) hiring now. New openings daily. Apply early, get seen first & 1-click ...",
-   "url": "https://www.ziprecruiter.com/Jobs/Computer-Science-Internship/-in-Charlotte,NC",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-222505946e9d",
-   "title": "Computer Science Internship Jobs in Los Angeles (372 Open Roles)",
-   "company": "Linkedin",
-   "description": "Today's top 372 Computer Science Internship jobs in Los Angeles. Leverage your professional network, and get hired. New Computer Science Internship jobs ...",
-   "url": "https://www.linkedin.com/jobs/computer-science-internship-jobs-los-angeles-ca",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-9ad0728912b7",
-   "title": "Computer science internship jobs in Fairfax, VA",
-   "company": "Indeed",
-   "description": "Browse 224 Computer Science Internship jobs in Fairfax, VA. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
-   "url": "https://www.indeed.com/q-computer-science-internship-l-fairfax,-va-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-5c82f65ea227",
-   "title": "2026 Computer Science Internships in California",
-   "company": "Wayup",
-   "description": "With an internship in computer science, you will also be able to explore one of the many sub-fields such as computer graphics, computational problems, software ...",
-   "url": "https://www.wayup.com/s/internships/computer-science/california/",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-3e131a863937",
-   "title": "Software Engineering Intern Jobs in Dallas (236 Open Roles)",
-   "company": "Linkedin",
-   "description": "236 Software Engineering Intern jobs in Dallas. Leverage your professional network, and get hired. Actively Hiring 4 days ago",
-   "url": "https://www.linkedin.com/jobs/software-engineering-intern-jobs-dallas-tx",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-25a8ec54b0b3",
-   "title": "Software Engineer Internships in December 2026",
-   "company": "Startup",
-   "description": "Start your Software Engineer career with an internship at a fast-growing startup. All Software Engineer jobs All internships. Workplace. On-site. Remote Hybrid.",
-   "url": "https://startup.jobs/roles/software-engineer/internships",
-   "location_text": "Remote",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-0dba22dadfae",
-   "title": "$19-$31/hr Software Engineer Intern Jobs in Boise, ID",
-   "company": "Ziprecruiter",
-   "description": "The median wage is $23.31 / hr. Most workers in this role earn between $19.66 and $27.45 per hour,",
-   "url": "https://www.ziprecruiter.com/Jobs/Software-Engineer-Intern/-in-Boise,ID",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-03f1cbffab81",
-   "title": "Software Engineer Internships in New York, NY (161 open now!) - Prosple",
-   "company": "Prosple",
-   "description": "Salary Software Engineer Internships in New York, NY (161 open now!) Jobs, internships, experiences & programs for students and fresh ...",
-   "url": "https://prosple.com/software-engineer-internships-new-york-ny",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
-  },
-  {
-   "id": "web-16b9402a7384",
-   "title": "Now Hiring: 700 Software Engineer Intern Jobs in Seattle, WA",
-   "company": "Indeed",
-   "description": "Software Engineering Intern (2027). Databricks. Bellevue, WA. $40 - $60 an hour. We're hiring across all of our teams, including full stack, backend ...",
-   "url": "https://www.indeed.com/q-software-engineer-intern-l-seattle,-wa-jobs.html",
-   "location_text": "",
-   "source": "web-search",
-   "last_seen": "2026-12-16T01:48:23.249489+00:00"
   }
  ]
 }
